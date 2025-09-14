@@ -1,0 +1,4 @@
+/* Custom styles to complement Tailwind */
+body {
+  scroll-behavior: smooth;
+}
